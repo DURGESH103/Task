@@ -1,4 +1,6 @@
 {
   "name": "LumiTask",
-  "displayName": "LumiTask"
+  "displayName": "LumiTask",
+  "version": "1.0.0",
+  "description": "Premium task management app with soft neumorphism and glassmorphism design"
 }

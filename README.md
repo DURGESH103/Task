@@ -1,79 +1,269 @@
-This is a new [**React Native**](https://reactnative.dev) project, bootstrapped using [`@react-native-community/cli`](https://github.com/react-native-community/cli).
+# 🌟 LumiTask - Premium Task Management App
 
-# Getting Started
+A production-ready React Native CLI task management application featuring soft neumorphism and modern glassmorphism aesthetics.
 
->**Note**: Make sure you have completed the [React Native - Environment Setup](https://reactnative.dev/docs/environment-setup) instructions till "Creating a new application" step, before proceeding.
+## ✨ Features
 
-## Step 1: Start the Metro Server
+- 🎨 **Premium UI/UX** - Soft neumorphism + glassmorphism design
+- 🌓 **Dark Mode** - Full dark mode support
+- 📊 **Analytics Dashboard** - Track productivity with beautiful charts
+- ✅ **Smart Task Management** - Swipe gestures, priority tags, categories
+- 🎯 **Progress Tracking** - Circular progress indicators and streak tracking
+- 🔔 **AI Insights** - Smart productivity suggestions
+- ⚡ **60fps Animations** - Smooth micro-interactions using Reanimated v3
+- 📱 **Cross-Platform** - iOS and Android support
 
-First, you will need to start **Metro**, the JavaScript _bundler_ that ships _with_ React Native.
+## 🛠 Tech Stack
 
-To start Metro, run the following command from the _root_ of your React Native project:
+- **React Native CLI** 0.73.6
+- **TypeScript**
+- **React Navigation v6** - Native stack & bottom tabs
+- **React Native Reanimated v3** - High-performance animations
+- **React Native Gesture Handler** - Touch interactions
+- **React Native SVG** - Charts and graphics
+- **Zustand** - Lightweight state management
+- **React Native Linear Gradient** - Gradient effects
+
+## 📋 Prerequisites
+
+- Node.js >= 18
+- npm or yarn
+- React Native development environment setup
+  - For iOS: Xcode 12+, CocoaPods
+  - For Android: Android Studio, JDK 11+
+
+## 🚀 Installation
+
+### 1. Install Dependencies
 
 ```bash
-# using npm
-npm start
-
-# OR using Yarn
-yarn start
+cd LumiTask
+npm install
+# or
+yarn install
 ```
 
-## Step 2: Start your Application
-
-Let Metro Bundler run in its _own_ terminal. Open a _new_ terminal from the _root_ of your React Native project. Run the following command to start your _Android_ or _iOS_ app:
-
-### For Android
+### 2. iOS Setup
 
 ```bash
-# using npm
-npm run android
-
-# OR using Yarn
-yarn android
+cd ios
+pod install
+cd ..
 ```
 
-### For iOS
+### 3. Android Setup
+
+No additional setup required. Gradle will handle dependencies.
+
+## 🏃 Running the App
+
+### iOS
 
 ```bash
-# using npm
 npm run ios
-
-# OR using Yarn
+# or
 yarn ios
 ```
 
-If everything is set up _correctly_, you should see your new app running in your _Android Emulator_ or _iOS Simulator_ shortly provided you have set up your emulator/simulator correctly.
+### Android
 
-This is one way to run your app — you can also run it directly from within Android Studio and Xcode respectively.
+```bash
+npm run android
+# or
+yarn android
+```
 
-## Step 3: Modifying your App
+### Start Metro Bundler
 
-Now that you have successfully run the app, let's modify it.
+```bash
+npm start
+# or
+yarn start
+```
 
-1. Open `App.tsx` in your text editor of choice and edit some lines.
-2. For **Android**: Press the <kbd>R</kbd> key twice or select **"Reload"** from the **Developer Menu** (<kbd>Ctrl</kbd> + <kbd>M</kbd> (on Window and Linux) or <kbd>Cmd ⌘</kbd> + <kbd>M</kbd> (on macOS)) to see your changes!
+## 📱 Screens
 
-   For **iOS**: Hit <kbd>Cmd ⌘</kbd> + <kbd>R</kbd> in your iOS Simulator to reload the app and see your changes!
+### 1. Splash Screen
+- Animated gradient background
+- Smooth fade + scale transitions
+- Auto-navigation to main app
 
-## Congratulations! :tada:
+### 2. Home Dashboard
+- Personalized greeting
+- Today's progress summary card
+- Quick action grid (Tasks, Goals, Analytics, Focus Mode)
+- AI-powered insights
+- Floating action button (FAB)
 
-You've successfully run and modified your React Native App. :partying_face:
+### 3. Tasks Screen
+- Horizontal calendar date picker
+- Active and completed task sections
+- Swipe left to delete
+- Swipe right to complete
+- Animated task cards with priority badges
+- Empty state with illustration
 
-### Now what?
+### 4. Analytics Screen
+- Weekly task completion chart
+- Circular productivity indicator
+- Streak and focus time stats
+- AI insights for peak performance
 
-- If you want to add this new React Native code to an existing application, check out the [Integration guide](https://reactnative.dev/docs/integration-with-existing-apps).
-- If you're curious to learn more about React Native, check out the [Introduction to React Native](https://reactnative.dev/docs/getting-started).
+### 5. Profile Screen
+- User avatar with gradient background
+- Stats grid (completed tasks, streak, productivity)
+- Achievement badges
+- Settings (dark mode toggle, notifications)
+- Edit profile and sign out options
 
-# Troubleshooting
+## 🎨 Design System
 
-If you can't get this to work, see the [Troubleshooting](https://reactnative.dev/docs/troubleshooting) page.
+### Color Palette
 
-# Learn More
+**Light Mode:**
+- Primary: `#2563EB` → `#1E40AF` (gradient)
+- Secondary: `#60A5FA`
+- Accent: `#C4B5FD`
+- Success: `#34D399`
+- Background: `#F8FAFC`
 
-To learn more about React Native, take a look at the following resources:
+**Dark Mode:**
+- Background: `#0F172A`
+- Surface: `#1E293B`
+- Elevated: `#334155`
 
-- [React Native Website](https://reactnative.dev) - learn more about React Native.
-- [Getting Started](https://reactnative.dev/docs/environment-setup) - an **overview** of React Native and how setup your environment.
-- [Learn the Basics](https://reactnative.dev/docs/getting-started) - a **guided tour** of the React Native **basics**.
-- [Blog](https://reactnative.dev/blog) - read the latest official React Native **Blog** posts.
-- [`@facebook/react-native`](https://github.com/facebook/react-native) - the Open Source; GitHub **repository** for React Native.
+### Typography
+- Modern sans-serif style (Inter/SF Pro inspired)
+- Sizes: H1 (32px), H2 (24px), H3 (20px), Body (16px), Caption (14px), Small (12px)
+
+### Spacing
+- 8px grid system
+- xs: 4px, sm: 8px, md: 16px, lg: 24px, xl: 32px, xxl: 48px
+
+### Border Radius
+- sm: 12px, md: 16px, lg: 24px, xl: 28px, full: 9999px
+
+## 🎭 Animations
+
+All animations use `react-native-reanimated` for 60fps performance:
+
+- **Button Press**: Scale 0.97 + glow pulse
+- **Checkbox**: Smooth path draw animation
+- **Card Elevation**: Press feedback
+- **Page Transitions**: Slide + fade
+- **Task Completion**: Subtle effects
+- **FAB**: Ripple + rotation animation
+
+Easing: `cubic-bezier(0.22, 1, 0.36, 1)`
+Duration: 250-350ms
+
+## 📂 Project Structure
+
+```
+LumiTask/
+├── src/
+│   ├── components/        # Reusable UI components
+│   │   ├── Button.tsx
+│   │   ├── NeumorphicCard.tsx
+│   │   ├── TaskCard.tsx
+│   │   ├── FAB.tsx
+│   │   └── CircularProgress.tsx
+│   ├── screens/          # App screens
+│   │   ├── SplashScreen.tsx
+│   │   ├── HomeScreen.tsx
+│   │   ├── TasksScreen.tsx
+│   │   ├── AnalyticsScreen.tsx
+│   │   └── ProfileScreen.tsx
+│   ├── navigation/       # Navigation configuration
+│   │   └── index.tsx
+│   ├── store/           # Zustand state management
+│   │   └── index.ts
+│   ├── theme/           # Design system
+│   │   ├── colors.ts
+│   │   └── index.ts
+│   ├── types/           # TypeScript types
+│   │   └── index.ts
+│   └── utils/           # Utility functions
+├── android/             # Android native code
+├── ios/                 # iOS native code
+└── App.tsx             # App entry point
+```
+
+## 🔧 Configuration
+
+### Disable New Architecture
+
+The app is configured to use the old architecture for maximum compatibility:
+
+**Android** (`android/gradle.properties`):
+```properties
+newArchEnabled=false
+```
+
+**iOS**: No additional configuration needed.
+
+### Reanimated Plugin
+
+Babel is configured with the Reanimated plugin (`babel.config.js`):
+```javascript
+plugins: ['react-native-reanimated/plugin']
+```
+
+## 🎯 Key Features Implementation
+
+### State Management (Zustand)
+- Global app state
+- Theme toggle
+- Task CRUD operations
+- User data and analytics
+
+### Gesture Handling
+- Swipe to delete/complete tasks
+- Pull to refresh (ready for implementation)
+- Drag & reorder (ready for implementation)
+
+### Navigation
+- Custom floating bottom tab bar
+- Smooth screen transitions
+- Type-safe navigation with TypeScript
+
+## 🐛 Troubleshooting
+
+### Metro Bundler Issues
+```bash
+npm start -- --reset-cache
+```
+
+### Android Build Issues
+```bash
+cd android
+./gradlew clean
+cd ..
+npm run android
+```
+
+### iOS Build Issues
+```bash
+cd ios
+pod deintegrate
+pod install
+cd ..
+npm run ios
+```
+
+### Reanimated Issues
+Make sure the Reanimated plugin is the last item in your Babel plugins array.
+
+## 📝 License
+
+MIT License - feel free to use this project for learning or production.
+
+## 🙏 Credits
+
+Designed and developed with ❤️ using modern React Native best practices.
+
+Inspired by: Apple Design, Linear, Calm App, and Tesla UI.
+
+---
+
+**Note**: This is a production-ready application. All dependencies are stable and compatible with React Native 0.73.6. No Expo, no experimental features, no TurboModules.
